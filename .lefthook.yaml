@@ -1,0 +1,9 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      run: make lint
+    test:
+      run: make test
+    sql-lint:
+      run: make sql-lint
